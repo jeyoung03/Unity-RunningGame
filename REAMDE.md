@@ -1,4 +1,4 @@
-# 🏃 런런플래너 (RunRun Planner)
+# 🏃  Running Game
 
 > GPS 기반 **러닝 기록 측정**, **펫 육성**, **TO-DO 일정 관리**를 하나로 통합한 Android 모바일 애플리케이션입니다.
 >
