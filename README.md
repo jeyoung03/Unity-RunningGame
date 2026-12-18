@@ -90,3 +90,21 @@ Rplanner/
 * **반응 속도:** 데이터 저장/로드 `0.5초` 이내, 화면 전환 `2초` 이내
 * **자원 및 용량:** 앱 설치 용량 `500MB` 이하, 백그라운드 GPS 측정 배터리 소모 시간당 `10%` 이하
 * **보안:** 모든 사용자 데이터는 기기 내 로컬(`PlayerPrefs`)에만 저장되며 외부 서버로 전송되지 않음
+
+## 실행화면
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/2b2ab320-2ffb-411b-acd4-5bdcf3e1e093" width="24%" />
+  <img src="https://github.com/user-attachments/assets/c295b549-71bd-4e86-bb4f-959bcf8b3a6d" width="24%" />
+ <img src="https://github.com/user-attachments/assets/267501e2-b269-4af3-9be1-b6afc90bcb40" width="24%" />
+</p>
+
+<br>
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/323f5123-a44c-46bb-867c-4077e92e7aed" width="35%" />
+
+</p>
+
+## 프로젝트 산출물(Docs)
+* [ 요구사항 명세서 바로가기](./docs/러닝게임_요구사항명세서.pdf)
+* [ 시스템 설계서 바로가기](./docs/러닝게임_설계서.pdf)
